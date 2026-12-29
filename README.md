@@ -1,2 +1,2 @@
-# LJ_Wedding0116
+# LJ_0116W
 Wedding app
